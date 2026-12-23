@@ -1,7 +1,7 @@
 # Hi, I'm Toma
 
 I'm a software engineer who uses creativity to bring ideas to life. My strengths are UI/UX design and frontend
-development, so I like to take an app all the way from the first design to a working product. Since these are all apps for personal use, I don't need to listen to stakeholders. Hence why I decide to incorporate some of my humor in the app titles. Besides this, I do try to adhere to all the latest coding conventions and OWASP standards.
+development, so I like to take an app all the way from the first design to a working product. These are personal projects, so I get to have some fun with the names. The code I take seriously: I follow current conventions and use OWASP guidance for security.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/toma-sakko-2a1187128/)
 
