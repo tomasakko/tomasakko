@@ -41,3 +41,5 @@ every app looks and behaves like part of the same family.
 | **Design** | Figma, design systems, design tokens |
 | **Frontend** | Angular, TypeScript, Flutter |
 | **Backend** | ASP.NET Core, Postgres |
+
+I work with [Claude Code](https://claude.com/product/claude-code) to realize my projects.
